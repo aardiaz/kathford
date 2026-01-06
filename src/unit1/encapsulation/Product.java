@@ -7,6 +7,7 @@ public class Product {
 	private String company;
 	private int price;
 	
+	public Product() {}
 	
 	public Product(int id, String name, String company, int price) {
 		this.id = id;

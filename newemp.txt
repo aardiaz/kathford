@@ -1,0 +1,8 @@
+Id = 8888
+Name = Hari Lama
+Company = Google
+Salary = 500000
+Id = 3434
+Name = Roman Thapa
+Company = Meta
+Salary = 900000
